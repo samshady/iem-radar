@@ -497,7 +497,7 @@
     "cable_detail": "8-strand silver-plated cable with hooded QDC 2-pin connectors",
     "accessories_included": "Starline silicone ear tips (3 sizes), 8-strand cable",
     "accessories_rating": 6.8,
-    "qc_and_known_issues": "Shell is large and heavy due to 8 drivers; QDC connector limits cable swaps; BA timbre can sound slightly unnatural on acoustic acoustic guitars.",
+    "qc_and_known_issues": "Shell is large and heavy due to 8 drivers; QDC connector limits cable swaps; BA timbre can sound slightly unnatural on acoustic guitars.",
     "gaming_score": 8.6,
     "community_score": 7.9,
     "crinacle_rank": "Unranked",
@@ -653,7 +653,7 @@
     "cable_detail": "High-purity 4-core braided single-crystal OFC cable (0.78mm 2-pin)",
     "accessories_included": "3 pairs balanced silicone tips, 3 pairs vocal silicone tips, storage pouch",
     "accessories_rating": 8.5,
-    "qc_and_known_issues": "Seamless resin build, zero driver flex, excellent acoustic chamber stability.",
+    "qc_and_known_issues": "One-piece resin build, zero driver flex, and stable acoustic chamber.",
     "gaming_score": 8.3,
     "community_score": 9.1,
     "crinacle_rank": "Unranked (2026 Model)",
@@ -2290,90 +2290,6 @@
     ]
   },
   {
-    "id": "qcy-melobuds-pro",
-    "name": "QCY MeloBuds Pro (HT08 / LDAC)",
-    "brand": "QCY",
-    "release_year": "2024-2025",
-    "status": "Active",
-    "price_usd_msrp": 39.99,
-    "price_eur_amazon": 42.0,
-    "price_eur_ali_choice": 29.5,
-    "price_eur_ali_1111": 24.5,
-    "driver_type": "1DD TWS (Hybrid ANC)",
-    "driver_detail": "12mm Dynamic Driver with Bio-Cellulose composite diaphragm",
-    "sound_signature": "Warm Energetic V-Curve / App PEQ",
-    "sound_description": "Deep, authoritative sub-bass slam, warm lower midrange, and crisp treble extension. Highly responsive to app EQ if you prefer a flatter, neutral profile.",
-    "nozzle_diameter_mm": 5.5,
-    "nozzle_warning": "No",
-    "comfort_rating": 9.0,
-    "build_material": "Matte polycarbonate with closed clamshell charging case",
-    "connection": "Bluetooth 5.3 (LDAC / Multipoint)",
-    "cable_detail": "True Wireless (No cable); Clamshell charging case with USB-C port",
-    "accessories_included": "Silicone ear tips (S/M/L), USB-C charging cable, manual",
-    "accessories_rating": 8.0,
-    "qc_and_known_issues": "Stock tuning is slightly bass-heavy out of the box; QCY companion app requires account registration.",
-    "gaming_score": 8.2,
-    "community_score": 8.8,
-    "crinacle_rank": "Unranked (Popular TWS Pick)",
-    "super_review_rating": "Best Sub-0 Feature Set",
-    "jays_audio_rating": "Top Value Daily Commute TWS",
-    "target_personas": [
-      "Wireless TWS Lovers",
-      "Bassheads & Theatrical EDM",
-      "Casual Everyday"
-    ],
-    "verified_stores": [
-      {
-        "name": "Amazon.de",
-        "url": "https://www.amazon.de/s?k=QCY+MeloBuds+Pro+HT08"
-      },
-      {
-        "name": "AliExpress Choice",
-        "url": "https://de.aliexpress.com/item/1005006959700436.html"
-      },
-      {
-        "name": "Linsoul",
-        "url": "https://www.linsoul.com/search?q=QCY+QCY+MeloBuds+Pro+%28HT08+%2F+LDAC%29"
-      },
-      {
-        "name": "ShenzhenAudio",
-        "url": "https://shenzhenaudio.com/pages/search-results-page?q=QCY+QCY+MeloBuds+Pro+%28HT08+%2F+LDAC%29"
-      }
-    ],
-    "notes": "Exact Model: HT08 (regulatory code BH24HT08A). Avoid AliExpress multi-SKU traps: listings often default to cheaper HT05 or T13 in the color dropdown. Look for the gold Hi-Res Wireless and LDAC logos on the box, the vertical egg-shaped case with bottom pairing button, and the glossy stem strip with optical wear sensor.",
-    "image": "assets/images/qcy-melobuds-pro.jpg",
-    "tagline": "The 2024 predecessor: 46dB Hybrid ANC, LDAC Hi-Res, and sub-\u20ac30 clearance value.",
-    "sound_summary": "Energetic, punchy, and fun sound backed by genuine Hi-Res LDAC decoding and strong noise isolation.",
-    "takeaway": "QCY's high-value flagship TWS. When buying on AliExpress, search 'QCY HT08' specifically to avoid seller bait-and-switch listings. In the color swatches, ensure the selected option says HT08 Pro (not HT05, T13, or case skins). You get adaptive 46dB ANC, multipoint Bluetooth 5.3, LDAC hi-res streaming, and optical in-ear auto-pause sensors.",
-    "fit_verdict": "5.5mm nozzle \u2022 Ergonomic stem design with IPX5 splash resistance.",
-    "gallery": [
-      {
-        "type": "earphones",
-        "label": "Earphones",
-        "badge": "Ergonomic Stem Shell",
-        "url": "assets/images/qcy-melobuds-pro.jpg"
-      },
-      {
-        "type": "detail",
-        "label": "Charging Case",
-        "badge": "Closed Clamshell Case with 34h Battery",
-        "url": "assets/images/qcy-melobuds-pro-detail.jpg"
-      },
-      {
-        "type": "packaging",
-        "label": "Packaging",
-        "badge": "QCY Retail Box",
-        "url": "assets/images/qcy-melobuds-pro-packaging.jpg"
-      },
-      {
-        "type": "accessories",
-        "label": "Accessories",
-        "badge": "Silicone Tips & USB-C Cable",
-        "url": "assets/images/qcy-melobuds-pro-accessories.jpg"
-      }
-    ]
-  },
-  {
     "id": "qcy-melobuds-n70",
     "name": "QCY MeloBuds N70 (HT18)",
     "brand": "QCY",
@@ -2428,7 +2344,7 @@
     "image": "assets/images/qcy-melobuds-n70.jpg",
     "tagline": "The 2025 flagship leap: Silicon MEMS micro-speaker tweeter, 56dB adaptive ANC, and Bluetooth 6.0.",
     "sound_summary": "Resolving, balanced sound with crystalline highs from its dedicated MEMS tweeter and clean, punchy bass that outclasses typical single-driver budget earbuds.",
-    "takeaway": "The direct successor to the MeloBuds Pro and a genuine technical breakthrough for budget wireless. Pairing a dynamic woofer with a cutting-edge USound MEMS micro-speaker tweeter, it fixes typical single-driver treble roll-off while boosting adaptive ANC to 56dB. When purchasing on AliExpress, search specifically for 'QCY HT18' or 'QCY N70' to avoid the 2022 T18 trap. Includes Bluetooth 6.0, LDAC, Google Fast Pair, and Qi wireless charging.",
+    "takeaway": "The direct successor to the MeloBuds Pro. Pairing a dynamic woofer with a USound MEMS micro-speaker tweeter fixes typical single-driver treble roll-off and boosts adaptive ANC to 56dB. When buying on AliExpress, search for 'QCY HT18' or 'QCY N70' to avoid the 2022 T18 trap. Includes Bluetooth 6.0, LDAC, Google Fast Pair, and Qi wireless charging.",
     "fit_verdict": "5.4mm nozzle \u2022 Ergonomic stem fit with 5 tip sizes (XS to XL) and IPX5 rating.",
     "gallery": [
       {
@@ -2504,7 +2420,7 @@
     "image": "assets/images/qcy-melobuds-n60.jpg",
     "tagline": "Sub-€35 value champion: coaxial 11mm+6mm dual dynamic drivers, 56dB ANC, and Bluetooth 6.0.",
     "sound_summary": "Punchy, visceral sub-bass slam and smooth, sparkly dual-driver treble with LDAC Hi-Res decoding.",
-    "takeaway": "At around €30 on AliExpress Choice, the N60 (HT19) eclipses the older HT08 MeloBuds Pro in every metric: cleaner bass/vocal separation via coaxial dual drivers, 56dB wideband ANC (vs 46dB), Bluetooth 6.0 with Google Fast Pair, and 45h total battery. Compared to the N70, it trades away Qi wireless charging for warmer, more coherent dynamic-driver highs.",
+    "takeaway": "At around €30 on AliExpress Choice, the N60 (HT19) beats the older HT08 MeloBuds Pro on every front. You get cleaner bass/vocal separation from coaxial dual drivers, 56dB wideband ANC (up from 46dB), Bluetooth 6.0 with Google Fast Pair, and 45h total battery. Compared to the N70, it drops Qi wireless charging in favor of warmer, more natural dynamic-driver highs.",
     "fit_verdict": "5.4mm nozzle \u2022 Slightly thicker dual-driver shell; IPX5 splashproof.",
     "gallery": [
       {
@@ -2562,7 +2478,7 @@
     "image": "assets/images/qcy-melobuds-n65.jpg",
     "tagline": "The 2026 commuter powerhouse: -60dB 8-mic ANC, 3-device multipoint, IMU head-tracking, and 50h battery.",
     "sound_summary": "Refined, phase-coherent single-driver vocals and tight bass paired with QCY's strongest speech and wind noise cancellation.",
-    "takeaway": "While the N60 (HT19) wins on sub-€35 dual-driver excitement, the N65 (HT21) justifies its ~€49 price for commuters and office power users. Its single 12mm vented driver delivers cleaner vocal coherence without crossover dip, its 8-mic array crushes wind and office chatter far better than the N60, and it adds 3-device multipoint, 11h single-charge stamina, head-nod call gestures, and a slimmer all-day shell.",
+    "takeaway": "While the N60 (HT19) wins on sub-€35 dual-driver punch, the N65 (HT21) justifies its ~€49 price for commuters and office work. Its single 12mm vented driver avoids crossover dip for cleaner vocals, and the 8-mic array cuts wind and office chatter far better than the N60. It also adds 3-device multipoint, 11h single-charge battery, head-nod call gestures, and a slimmer shell.",
     "fit_verdict": "5.4mm nozzle \u2022 Slimmer, contoured shell with 5 tip sizes for 8-hour comfort.",
     "gallery": [
       {
