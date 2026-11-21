@@ -2458,6 +2458,122 @@
     ]
   },
   {
+    "id": "qcy-melobuds-n60",
+    "name": "QCY MeloBuds N60 (HT19 / Dual-DD)",
+    "brand": "QCY",
+    "release_year": "2025-2026",
+    "status": "Active",
+    "price_usd_msrp": 34.99,
+    "price_eur_amazon": 39.0,
+    "price_eur_ali_choice": 30.5,
+    "price_eur_ali_1111": 26.0,
+    "driver_type": "2DD TWS (Coaxial)",
+    "driver_detail": "Coaxial Dual Dynamic Drivers (11mm Woofer + 6mm Micro-Tweeter)",
+    "sound_signature": "Energetic V-Shape / LDAC Dual-DD",
+    "sound_description": "Coaxial dual dynamic drivers deliver deep, authoritative sub-bass slam and crisp, airy treble sparkle with zero MEMS metallic glare. Beats the older HT08 Pro in instrument separation, ANC depth, and Bluetooth 6.0 stability.",
+    "nozzle_diameter_mm": 5.4,
+    "nozzle_warning": "No",
+    "comfort_rating": 8.9,
+    "build_material": "Sculpted polycarbonate stem shell (bulkier dual-driver housing), matte/gloss clamshell case",
+    "connection": "Bluetooth 6.0 (LDAC / Dual-Device Multipoint)",
+    "cable_detail": "True Wireless (No cable); USB-C charging case with 45h total battery (no Qi wireless)",
+    "accessories_included": "Silicone ear tips (S/M/L), USB-C charging cable, manual",
+    "accessories_rating": 8.0,
+    "qc_and_known_issues": "Slightly thicker earbud housing to fit coaxial dual drivers; glossy case lid can pick up micro-scratches.",
+    "gaming_score": 8.6,
+    "community_score": 9.1,
+    "crinacle_rank": "Unranked (Sub-€35 Dual-DD Value)",
+    "super_review_rating": "Beats HT08 Pro at Lower Price",
+    "jays_audio_rating": "Best Sub-€35 Dual-Driver TWS",
+    "target_personas": [
+      "Wireless TWS Lovers",
+      "Pop, EDM & Hip-Hop",
+      "Casual Everyday"
+    ],
+    "verified_stores": [
+      {
+        "name": "Amazon.de",
+        "url": "https://www.amazon.de/s?k=QCY+MeloBuds+N60"
+      },
+      {
+        "name": "AliExpress Choice",
+        "url": "https://de.aliexpress.com/item/1005009943157236.html"
+      }
+    ],
+    "notes": "Engineering code: HT19 (regulatory BH25HT19A). Coaxial 11mm+6mm dual dynamic drivers, 56dB PureSilenz wideband ANC (up to 5.5kHz), Bluetooth 6.0, Google Fast Pair, LDAC, and 45h total battery. Clearly outperforms the older HT08 MeloBuds Pro.",
+    "image": "assets/images/qcy-melobuds-n60.jpg",
+    "tagline": "Sub-€35 value champion: coaxial 11mm+6mm dual dynamic drivers, 56dB ANC, and Bluetooth 6.0.",
+    "sound_summary": "Punchy, visceral sub-bass slam and smooth, sparkly dual-driver treble with LDAC Hi-Res decoding.",
+    "takeaway": "At around €30 on AliExpress Choice, the N60 (HT19) eclipses the older HT08 MeloBuds Pro in every metric: cleaner bass/vocal separation via coaxial dual drivers, 56dB wideband ANC (vs 46dB), Bluetooth 6.0 with Google Fast Pair, and 45h total battery. Compared to the N70, it trades away Qi wireless charging for warmer, more coherent dynamic-driver highs.",
+    "fit_verdict": "5.4mm nozzle \u2022 Slightly thicker dual-driver shell; IPX5 splashproof.",
+    "gallery": [
+      {
+        "type": "earphones",
+        "label": "Earphones & Case",
+        "badge": "Coaxial Dual-DD Stem & Hi-Res LDAC",
+        "url": "assets/images/qcy-melobuds-n60.jpg"
+      }
+    ]
+  },
+  {
+    "id": "qcy-melobuds-n65",
+    "name": "QCY MeloBuds N65 (HT21 / -60dB ANC)",
+    "brand": "QCY",
+    "release_year": "2026",
+    "status": "Active",
+    "price_usd_msrp": 54.99,
+    "price_eur_amazon": 59.0,
+    "price_eur_ali_choice": 49.0,
+    "price_eur_ali_1111": 42.0,
+    "driver_type": "1DD TWS (Vented)",
+    "driver_detail": "12mm Vented High-Excursion Dynamic Driver with Dual-Chamber Acoustic Damping",
+    "sound_signature": "Balanced Coherent / Natural Vocals",
+    "sound_description": "Single point-source 12mm vented driver eliminates dual-driver crossover phase lag, delivering grounded, natural vocal timbre, tight damped bass, and fatigue-free treble.",
+    "nozzle_diameter_mm": 5.4,
+    "nozzle_warning": "No",
+    "comfort_rating": 9.4,
+    "build_material": "Slim contoured polycarbonate stem shell, Excimer anti-fingerprint matte case with LED strip",
+    "connection": "Bluetooth 6.0 (LDAC / 3-Device Multipoint)",
+    "cable_detail": "True Wireless (No cable); USB-C charging case with 50h total battery (no Qi wireless)",
+    "accessories_included": "5 pairs silicone tips (XS to XL), USB-C charging cable, user manual",
+    "accessories_rating": 8.6,
+    "qc_and_known_issues": "Omits Qi wireless charging and optical in-ear wear detection sensors; 3-device multipoint falls back to AAC/SBC when active.",
+    "gaming_score": 8.8,
+    "community_score": 9.2,
+    "crinacle_rank": "Unranked (2026 Commuter ANC Benchmark)",
+    "super_review_rating": "Best QCY Commuter & Vocal Coherence",
+    "jays_audio_rating": "Top 8-Mic Wind ANC & 3-Device TWS",
+    "target_personas": [
+      "Wireless TWS Lovers",
+      "Daily Commuters & Flights",
+      "Vocal & Acoustic Lovers"
+    ],
+    "verified_stores": [
+      {
+        "name": "Amazon.de",
+        "url": "https://www.amazon.de/s?k=QCY+MeloBuds+N65"
+      },
+      {
+        "name": "AliExpress Choice",
+        "url": "https://de.aliexpress.com/item/1005012280076565.html"
+      }
+    ],
+    "notes": "Engineering code: HT21 (regulatory BH26HT21A). Features -60dB AI Adaptive ANC (5.5kHz), 8-mic array with aerodynamic wind ducts, 3-device multipoint, 6-axis IMU dynamic head-tracking spatial audio + nod/shake call gestures, and 11h/50h battery.",
+    "image": "assets/images/qcy-melobuds-n65.jpg",
+    "tagline": "The 2026 commuter powerhouse: -60dB 8-mic ANC, 3-device multipoint, IMU head-tracking, and 50h battery.",
+    "sound_summary": "Refined, phase-coherent single-driver vocals and tight bass paired with QCY's strongest speech and wind noise cancellation.",
+    "takeaway": "While the N60 (HT19) wins on sub-€35 dual-driver excitement, the N65 (HT21) justifies its ~€49 price for commuters and office power users. Its single 12mm vented driver delivers cleaner vocal coherence without crossover dip, its 8-mic array crushes wind and office chatter far better than the N60, and it adds 3-device multipoint, 11h single-charge stamina, head-nod call gestures, and a slimmer all-day shell.",
+    "fit_verdict": "5.4mm nozzle \u2022 Slimmer, contoured shell with 5 tip sizes for 8-hour comfort.",
+    "gallery": [
+      {
+        "type": "earphones",
+        "label": "Earphones & Case",
+        "badge": "Slim Contoured Shell & Excimer Matte Case",
+        "url": "assets/images/qcy-melobuds-n65.jpg"
+      }
+    ]
+  },
+  {
     "id": "earfun-air-pro-4",
     "name": "EarFun Air Pro 4",
     "brand": "EarFun",

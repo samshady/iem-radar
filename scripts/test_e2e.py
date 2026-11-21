@@ -106,10 +106,10 @@ async def run_e2e_tests():
                 record_fail("Page title check", f"Unexpected title: '{title}'")
 
             cards = await page.locator("#cards-view > div").all()
-            if len(cards) == 36:
-                record_pass("All 36 IEM cards rendered in main view")
+            if len(cards) == 38:
+                record_pass("All 38 IEM cards rendered in main view")
             else:
-                record_fail("Card count", f"Expected 36 cards, found {len(cards)}")
+                record_fail("Card count", f"Expected 38 cards, found {len(cards)}")
 
             # Check that images inside cards actually loaded (naturalWidth > 0)
             await page.wait_for_timeout(500)
@@ -126,17 +126,17 @@ async def run_e2e_tests():
                     return { total: imgs.length, badCount: bad.length, badSources: bad.map(i => i.src) };
                 }
             """)
-            if images_ok["badCount"] == 0 and images_ok["total"] == 36:
+            if images_ok["badCount"] == 0 and images_ok["total"] == 38:
                 record_pass(f"All {images_ok['total']} card product images loaded successfully (naturalWidth > 0)")
             else:
                 record_fail("Card product images", f"Found {images_ok['badCount']} broken images: {images_ok['badSources']}")
 
             # Check that every single IEM card displays the dedicated Acoustic & Fit Profile box
             acoustic_boxes = await page.locator("#cards-view span:has-text('Acoustic & Fit Profile:')").count()
-            if acoustic_boxes == 36:
-                record_pass("All 36 IEM cards render dedicated 'Acoustic & Fit Profile:' breakdown")
+            if acoustic_boxes == 38:
+                record_pass("All 38 IEM cards render dedicated 'Acoustic & Fit Profile:' breakdown")
             else:
-                record_fail("Acoustic profile count", f"Expected 36 cards with profile, got {acoustic_boxes}")
+                record_fail("Acoustic profile count", f"Expected 38 cards with profile, got {acoustic_boxes}")
 
             # -----------------------------------------------------------------
             # TEST 2: Search Functionality
@@ -155,10 +155,10 @@ async def run_e2e_tests():
             await page.click("#clear-search-btn")
             await page.wait_for_timeout(300)
             visible_after_clear = await page.locator("#cards-view > div:not(.hidden)").count()
-            if visible_after_clear == 36:
-                record_pass("Clear search button restored all 36 cards")
+            if visible_after_clear == 38:
+                record_pass("Clear search button restored all 38 cards")
             else:
-                record_fail("Clear search", f"Expected 36 cards, got {visible_after_clear}")
+                record_fail("Clear search", f"Expected 38 cards, got {visible_after_clear}")
 
             # Search by sound character
             await page.fill("#search-input", "planar")
@@ -182,12 +182,14 @@ async def run_e2e_tests():
             st1_visible = await page.locator("#cards-view h3:has-text('Moondrop Space Travel')").first.is_visible()
             st2_visible = await page.locator("#cards-view h3:has-text('Moondrop Space Travel 2')").is_visible()
             qcy_pro_visible = await page.locator("#cards-view h3:has-text('QCY MeloBuds Pro')").is_visible()
+            qcy_n60_visible = await page.locator("#cards-view h3:has-text('QCY MeloBuds N60')").is_visible()
+            qcy_n65_visible = await page.locator("#cards-view h3:has-text('QCY MeloBuds N65')").is_visible()
             qcy_n70_visible = await page.locator("#cards-view h3:has-text('QCY MeloBuds N70')").is_visible()
             earfun_visible = await page.locator("#cards-view h3:has-text('EarFun Air Pro 4')").is_visible()
-            if tws_count == 5 and st1_visible and st2_visible and qcy_pro_visible and qcy_n70_visible and earfun_visible:
-                record_pass(f"Wireless TWS filter showed {tws_count} sets including Space Travel 1, Space Travel 2, MeloBuds Pro, MeloBuds N70, and EarFun Air Pro 4")
+            if tws_count == 7 and st1_visible and st2_visible and qcy_pro_visible and qcy_n60_visible and qcy_n65_visible and qcy_n70_visible and earfun_visible:
+                record_pass(f"Wireless TWS filter showed {tws_count} sets including Space Travel 1/2, MeloBuds Pro/N60/N65/N70, and EarFun Air Pro 4")
             else:
-                record_fail("Wireless TWS filter", f"Count: {tws_count}, ST1: {st1_visible}, ST2: {st2_visible}, QCY Pro: {qcy_pro_visible}, QCY N70: {qcy_n70_visible}, EarFun: {earfun_visible}")
+                record_fail("Wireless TWS filter", f"Count: {tws_count}, ST1: {st1_visible}, ST2: {st2_visible}, QCY Pro: {qcy_pro_visible}, N60: {qcy_n60_visible}, N65: {qcy_n65_visible}, N70: {qcy_n70_visible}, EarFun: {earfun_visible}")
 
             # Small Ears filter
             await page.click("button[data-filter='Small Ears & Sleep']")
@@ -213,10 +215,10 @@ async def run_e2e_tests():
             await page.click("button[data-filter='all']")
             await page.wait_for_timeout(300)
             count_all = await page.locator("#cards-view > div:not(.hidden)").count()
-            if count_all == 36:
-                record_pass("All (36) filter restored all 36 cards")
+            if count_all == 38:
+                record_pass("All (38) filter restored all 38 cards")
             else:
-                record_fail("All filter", f"Expected 36, got {count_all}")
+                record_fail("All filter", f"Expected 38, got {count_all}")
 
             # -----------------------------------------------------------------
             # TEST 4: Sort Dropdown
@@ -249,8 +251,8 @@ async def run_e2e_tests():
             table_visible = await page.locator("#table-view").is_visible()
             cards_visible = await page.locator("#cards-view").is_visible()
             row_count = await page.locator("#table-body tr").count()
-            if table_visible and not cards_visible and row_count == 36:
-                record_pass("Switched to Comparison Table view; 36 table rows rendered")
+            if table_visible and not cards_visible and row_count == 38:
+                record_pass("Switched to Comparison Table view; 38 table rows rendered")
             else:
                 record_fail("Table view switch", f"Table vis: {table_visible}, Cards vis: {cards_visible}, Rows: {row_count}")
 
@@ -335,10 +337,10 @@ async def run_e2e_tests():
             await page.click("#clear-shared-view-btn")
             await page.wait_for_timeout(300)
             all_restored = await page.locator("#cards-view > div:not(.hidden)").count()
-            if all_restored == 36:
-                record_pass("Show All button successfully restored all 36 models")
+            if all_restored == 38:
+                record_pass("Show All button successfully restored all 38 models")
             else:
-                record_fail("Restore from shared", f"Expected 36, got {all_restored}")
+                record_fail("Restore from shared", f"Expected 38, got {all_restored}")
 
             # -----------------------------------------------------------------
             # TEST 8: Detail Modal & Local Note Saving
