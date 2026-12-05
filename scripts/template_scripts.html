@@ -152,6 +152,15 @@
     });
 
     // Shortlist Logic
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function updateShortlistUI() {
       wishlistCounterBadge.textContent = shortlist.length;
       drawerCountLabel.textContent = `${shortlist.length} item${shortlist.length === 1 ? '' : 's'} saved`;
@@ -170,23 +179,26 @@
       const savedItems = iemsData.filter(i => shortlist.includes(i.id));
       wishlistItemsContainer.innerHTML = savedItems.map(item => {
         const note = personalNotes[item.id] || '';
+        const safeName = escapeHtml(item.name);
+        const safeId = escapeHtml(item.id);
+        const safeImg = escapeHtml(item.image || 'assets/images/' + item.id + '.jpg');
         return `
           <div class="p-3.5 rounded-xl bg-studio-950 border border-studio-border flex flex-col gap-2">
             <div class="flex items-center justify-between gap-3">
               <div class="flex items-center space-x-3 min-w-0">
-                <img src="${item.image || 'assets/images/' + item.id + '.jpg'}" alt="${item.name}" class="w-12 h-12 rounded-lg object-contain bg-studio-900 border border-studio-border p-1 shrink-0">
+                <img src="${safeImg}" alt="${safeName}" class="w-12 h-12 rounded-lg object-contain bg-studio-900 border border-studio-border p-1 shrink-0">
                 <div class="min-w-0">
-                  <h4 class="text-base font-bold text-white truncate">${item.name}</h4>
-                  <span class="text-xs font-mono text-amber-400">~€${item.price_eur_amazon} (Amazon) • ~€${item.price_eur_ali_1111} (11.11)</span>
+                  <h4 class="text-base font-bold text-white truncate">${safeName}</h4>
+                  <span class="text-xs font-mono text-amber-400">~€${escapeHtml(item.price_eur_amazon)} (Amazon) • ~€${escapeHtml(item.price_eur_ali_1111)} (11.11)</span>
                 </div>
               </div>
-              <button type="button" onclick="removeFromShortlist('${item.id}')" aria-label="Remove item" class="w-7 h-7 rounded-md bg-studio-900 hover:bg-rose-500/20 text-slate-400 hover:text-rose-400 flex items-center justify-center transition shrink-0">
+              <button type="button" onclick="removeFromShortlist('${safeId}')" aria-label="Remove item" class="w-7 h-7 rounded-md bg-studio-900 hover:bg-rose-500/20 text-slate-400 hover:text-rose-400 flex items-center justify-center transition shrink-0">
                 <i class="fa-solid fa-trash-can text-xs"></i>
               </button>
             </div>
             ${note ? `
               <div class="text-sm p-2 rounded bg-studio-900 text-slate-200 italic border border-studio-border">
-                "${note}"
+                "${escapeHtml(note)}"
               </div>
             ` : ''}
           </div>
@@ -755,6 +767,23 @@
     const deckSpotifyLink = document.getElementById('deck-spotify-link');
     const deckCatButtons = document.querySelectorAll('.deck-cat-btn');
 
+    // Lazy YouTube API loader (zero Google/YouTube requests until user clicks play)
+    let ytApiRequested = false;
+    let ytPendingAutoPlay = false;
+
+    function ensureYouTubeApi(autoPlay = false) {
+      if (autoPlay) ytPendingAutoPlay = true;
+      if (isYtReady && ytPlayer) return true;
+      if (!ytApiRequested) {
+        ytApiRequested = true;
+        const script = document.createElement('script');
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.async = true;
+        document.head.appendChild(script);
+      }
+      return false;
+    }
+
     // YouTube API init
     window.onYouTubeIframeAPIReady = function() {
       ytPlayer = new YT.Player('yt-player', {
@@ -772,6 +801,12 @@
           onReady: () => {
             isYtReady = true;
             ytPlayer.setVolume(75);
+            if (ytPendingAutoPlay) {
+              ytPendingAutoPlay = false;
+              ytPlayer.loadVideoById(playlist[currentTrackIdx].id);
+              isPlaying = true;
+              setPlayingVisuals(true);
+            }
           },
           onStateChange: (event) => {
             if (event.data === YT.PlayerState.PLAYING) {
@@ -849,13 +884,17 @@
         } else {
           ytPlayer.cueVideoById(track.id);
         }
+      } else if (autoPlay) {
+        pillPlayIcon.className = 'fa-solid fa-spinner animate-spin text-amber-400';
+        ensureYouTubeApi(true);
       }
     }
 
     function togglePlay() {
       if (!isYtReady || !ytPlayer) {
-        // Player still connecting or loading
+        // Lazy-load YouTube IFrame API on first user playback interaction
         pillPlayIcon.className = 'fa-solid fa-spinner animate-spin text-amber-400';
+        ensureYouTubeApi(true);
         return;
       }
       if (isPlaying) {
