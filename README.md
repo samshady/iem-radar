@@ -2,7 +2,7 @@
 
 A structured database and interactive web dashboard evaluating budget and benchmark In-Ear Monitors (IEMs), budget headphones (< €100), and bone conduction transducers, specifically tailored for European/German buyers with live pricing comparisons, acoustic sound profiles, reviewer consensus scores, and ergonomic sizing metrics.
 
-The live interactive application is deployed at: [https://samshady.github.io/iem-radar/](https://samshady.github.io/iem-radar/)
+The live interactive application is deployed at: [https://iems.samshady.dev/](https://iems.samshady.dev/)
 
 ---
 
