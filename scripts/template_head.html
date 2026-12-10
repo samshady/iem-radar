@@ -126,6 +126,19 @@
     .touch-snap-start {
       scroll-snap-align: start;
     }
+    @media (max-width: 767px) {
+      .filter-pill,
+      .toolkit-tab-btn {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      main a[target="_blank"] {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+    }
   </style>
 </head>
 <body class="min-h-screen custom-scrollbar antialiased selection:bg-amber-400 selection:text-black">

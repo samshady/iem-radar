@@ -126,6 +126,19 @@
     .touch-snap-start {
       scroll-snap-align: start;
     }
+    @media (max-width: 767px) {
+      .filter-pill,
+      .toolkit-tab-btn {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      main a[target="_blank"] {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+    }
   </style>
 </head>
 <body class="min-h-screen custom-scrollbar antialiased selection:bg-amber-400 selection:text-black">
@@ -133,23 +146,23 @@
 
   <!-- NAVIGATION HEADER -->
   <header class="sticky top-0 z-40 bg-studio-950/90 backdrop-blur-md border-b border-studio-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-3.5 flex items-center justify-between gap-3 sm:gap-4">
-      <div class="flex items-center space-x-2.5 sm:space-x-3.5 min-w-0">
-        <a href="#" class="flex items-center space-x-2.5 sm:space-x-3 group min-w-0">
-          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-amber-400 text-black flex items-center justify-center font-display font-extrabold text-base sm:text-lg shadow-sm group-hover:bg-amber-300 transition shrink-0">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2 sm:py-3.5 flex items-center justify-between gap-2 sm:gap-4">
+      <div class="flex items-center space-x-2 sm:space-x-3.5 min-w-0">
+        <a href="#" class="flex items-center space-x-2 sm:space-x-3 group min-w-0 min-h-[44px]">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-amber-400 text-black flex items-center justify-center font-display font-extrabold text-sm sm:text-lg shadow-sm group-hover:bg-amber-300 transition shrink-0">
             <i class="fa-solid fa-headphones"></i>
           </div>
           <div class="min-w-0">
             <div class="flex items-center space-x-1.5 sm:space-x-2">
-              <h1 class="text-lg sm:text-xl font-display font-extrabold tracking-tight text-white group-hover:text-amber-300 transition truncate">Sam's IEM Notes</h1>
-              <span class="text-xs font-mono px-2 py-0.5 rounded-md bg-studio-800 text-slate-300 border border-studio-border font-semibold shrink-0">2026 Picks</span>
+              <h1 class="text-base sm:text-xl font-display font-extrabold tracking-tight text-white group-hover:text-amber-300 transition whitespace-nowrap">Sam's IEM Notes</h1>
+              <span class="hidden sm:inline-block text-xs font-mono px-2 py-0.5 rounded-md bg-studio-800 text-slate-300 border border-studio-border font-semibold shrink-0">2026 Picks</span>
             </div>
             <p class="hidden sm:block text-xs sm:text-sm text-slate-300 font-normal truncate">Curated Chi-Fi guide, nozzle measurements &amp; listening bench</p>
           </div>
         </a>
       </div>
 
-      <nav class="flex items-center space-x-2 sm:space-x-2.5 shrink-0">
+      <nav class="flex items-center space-x-1.5 sm:space-x-2.5 shrink-0">
         <a href="#picks" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-studio-900 hover:bg-studio-850 text-xs font-semibold text-slate-200 border border-studio-border transition btn-tactile">
           <i class="fa-solid fa-layer-group text-amber-400"></i>
           <span>The Sets</span>
@@ -166,39 +179,39 @@
           <i class="fa-solid fa-toolbox text-emerald-400"></i>
           <span>Gear Toolkit</span>
         </a>
-        <button type="button" id="open-soundbench-nav-btn" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-studio-900 hover:bg-studio-850 text-xs font-semibold text-amber-300 border border-amber-400/40 hover:border-amber-400 transition btn-tactile min-h-[44px]" aria-label="Open Acoustic Sound Bench player" title="Open Acoustic Sound Bench player">
+        <button type="button" id="open-soundbench-nav-btn" class="flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-studio-900 hover:bg-studio-850 text-xs font-semibold text-amber-300 border border-amber-400/40 hover:border-amber-400 transition btn-tactile min-h-[44px] min-w-[44px]" aria-label="Open Acoustic Sound Bench player" title="Open Acoustic Sound Bench player">
           <i class="fa-solid fa-music text-amber-400"></i>
           <span class="hidden sm:inline">Sound Bench</span>
         </button>
-        <button type="button" id="open-wishlist-top-btn" class="relative px-3 sm:px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-black font-bold text-xs transition flex items-center gap-1.5 sm:gap-2 shadow-sm btn-tactile">
+        <button type="button" id="open-wishlist-top-btn" class="relative px-2.5 sm:px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-black font-bold text-xs transition flex items-center gap-1.5 sm:gap-2 shadow-sm btn-tactile min-h-[44px]">
           <i class="fa-solid fa-bookmark text-black"></i>
-          <span>Saved Picks</span>
+          <span>Saved<span class="hidden sm:inline"> Picks</span></span>
           <span id="wishlist-counter-badge" class="px-1.5 py-0.5 rounded-full bg-black text-amber-300 font-mono text-xs font-extrabold ml-0.5">0</span>
         </button>
       </nav>
     </div>
 
     <!-- Mobile Quick Navigation Strip (visible only on small screens) -->
-    <div class="sm:hidden border-t border-studio-border/60 bg-studio-950 px-3 py-1.5 flex items-center justify-between gap-1.5 overflow-x-auto text-xs font-mono">
-      <a href="#picks" class="flex-1 text-center py-1.5 px-2 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex items-center justify-center gap-1 active:bg-amber-400 active:text-black">
+    <div class="sm:hidden border-t border-studio-border/60 bg-studio-950 px-2.5 py-1.5 grid grid-cols-5 gap-1 text-xs font-mono">
+      <a href="#picks" class="min-h-[44px] text-center py-1 px-0.5 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex flex-col items-center justify-center gap-0.5 active:bg-amber-400 active:text-black">
         <i class="fa-solid fa-layer-group text-amber-400"></i>
-        <span>35 Sets</span>
+        <span>Sets</span>
       </a>
-      <button type="button" id="open-soundbench-mobile-btn" class="flex-1 text-center py-1.5 px-2 rounded-lg bg-studio-900 border border-studio-border/80 text-amber-300 font-semibold flex items-center justify-center gap-1 active:bg-amber-400 active:text-black min-h-[44px]" aria-label="Open Sound Bench player">
+      <button type="button" id="open-soundbench-mobile-btn" class="min-h-[44px] text-center py-1 px-0.5 rounded-lg bg-studio-900 border border-studio-border/80 text-amber-300 font-semibold flex flex-col items-center justify-center gap-0.5 active:bg-amber-400 active:text-black" aria-label="Open Sound Bench player">
         <i class="fa-solid fa-music text-amber-400"></i>
         <span>Bench</span>
       </button>
-      <a href="#headphones-bench" class="flex-1 text-center py-1.5 px-2 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex items-center justify-center gap-1 active:bg-purple-400 active:text-black">
+      <a href="#headphones-bench" class="min-h-[44px] text-center py-1 px-0.5 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex flex-col items-center justify-center gap-0.5 active:bg-purple-400 active:text-black">
         <i class="fa-solid fa-headphones text-purple-400"></i>
         <span>Cans</span>
       </a>
-      <a href="#nozzle-guide" class="flex-1 text-center py-1.5 px-2 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex items-center justify-center gap-1 active:bg-sky-400 active:text-black">
+      <a href="#nozzle-guide" class="min-h-[44px] text-center py-1 px-0.5 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex flex-col items-center justify-center gap-0.5 active:bg-sky-400 active:text-black">
         <i class="fa-solid fa-ruler-horizontal text-sky-400"></i>
-        <span>Fit Guide</span>
+        <span>Fit</span>
       </a>
-      <a href="#gear-toolkit" class="flex-1 text-center py-1.5 px-2 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex items-center justify-center gap-1 active:bg-emerald-400 active:text-black">
+      <a href="#gear-toolkit" class="min-h-[44px] text-center py-1 px-0.5 rounded-lg bg-studio-900 border border-studio-border/80 text-slate-200 font-semibold flex flex-col items-center justify-center gap-0.5 active:bg-emerald-400 active:text-black">
         <i class="fa-solid fa-toolbox text-emerald-400"></i>
-        <span>Toolkit</span>
+        <span>Gear</span>
       </a>
     </div>
   </header>
@@ -1537,7 +1550,7 @@
               <i class="fa-solid fa-bolt"></i>
               <span>The Sub-€10 PEQ Hack: Cross-Flashing the JCALLY JM12</span>
             </div>
-            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold">Community Tested</span>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 text-xs font-bold">Community Tested</span>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
@@ -2224,23 +2237,23 @@
               <div class="bg-studio-950 p-2.5 rounded-lg border border-studio-border/60 text-xs font-mono text-slate-300 space-y-1.5">
                 <div>
                   <span class="text-amber-300 font-bold block">1. The Multi-SKU Dropdown Trap:</span>
-                  <span class="text-slate-400 text-[11px] leading-tight block">Sellers bait with a low anchor price (€12 to €18), but the default selected color swatch in your cart is an older HT05, T13, or case skin. Always verify that the active swatch label says <strong>HT08 Pro</strong> or <strong>HT18 N70</strong>.</span>
+                  <span class="text-slate-400 text-xs leading-tight block">Sellers bait with a low anchor price (€12 to €18), but the default selected color swatch in your cart is an older HT05, T13, or case skin. Always verify that the active swatch label says <strong>HT08 Pro</strong> or <strong>HT18 N70</strong>.</span>
                 </div>
                 <div>
                   <span class="text-cyan-300 font-bold block">2. Fatal T18 vs HT18 Trap:</span>
-                  <span class="text-slate-400 text-[11px] leading-tight block">Never search "QCY T18" (old 2022 model with zero ANC). Search <strong>"QCY HT18"</strong> or <strong>"QCY N70"</strong> to get the 2025 flagship with 56dB ANC, BT 6.0, and MEMS tweeter.</span>
+                  <span class="text-slate-400 text-xs leading-tight block">Never search "QCY T18" (old 2022 model with zero ANC). Search <strong>"QCY HT18"</strong> or <strong>"QCY N70"</strong> to get the 2025 flagship with 56dB ANC, BT 6.0, and MEMS tweeter.</span>
                 </div>
                 <div>
                   <span class="text-emerald-300 font-bold block">3. Box &amp; Hardware Verification:</span>
-                  <span class="text-slate-400 text-[11px] leading-tight block">• <strong>HT08 Pro (BH24HT08A):</strong> Gold Hi-Res / LDAC badge on box, standing egg case, glossy stem stripe, optical in-ear wear sensor.<br>• <strong>HT05 ANC (BH21HT05A):</strong> Flat horizontal case, SBC/AAC only, no LDAC, no wear sensor.<br>• <strong>N20 / HT20 (BH25HT20A):</strong> Budget ANC workhorse (13mm, 50dB ANC, BT 6.0, AAC/SBC only, NO LDAC).</span>
+                  <span class="text-slate-400 text-xs leading-tight block">• <strong>HT08 Pro (BH24HT08A):</strong> Gold Hi-Res / LDAC badge on box, standing egg case, glossy stem stripe, optical in-ear wear sensor.<br>• <strong>HT05 ANC (BH21HT05A):</strong> Flat horizontal case, SBC/AAC only, no LDAC, no wear sensor.<br>• <strong>N20 / HT20 (BH25HT20A):</strong> Budget ANC workhorse (13mm, 50dB ANC, BT 6.0, AAC/SBC only, NO LDAC).</span>
                 </div>
                 <div>
                   <span class="text-rose-300 font-bold block">4. The HT19 vs HT08 &amp; HT18 Hierarchy:</span>
-                  <span class="text-slate-400 text-[11px] leading-tight block">• <strong>HT19 beats HT08:</strong> Coaxial dual drivers (11mm+6mm) prevent bass bleed into vocals; 56dB wideband ANC (vs 46dB); BT 6.0 stability; 45h battery (vs 34h).<br>• <strong>HT19 vs HT18:</strong> HT18 has Qi wireless and faster MEMS micro-transients, but HT19 offers smoother, warmer vocal cohesion with zero metallic glare at a sub-€30 price.</span>
+                  <span class="text-slate-400 text-xs leading-tight block">• <strong>HT19 beats HT08:</strong> Coaxial dual drivers (11mm+6mm) prevent bass bleed into vocals; 56dB wideband ANC (vs 46dB); BT 6.0 stability; 45h battery (vs 34h).<br>• <strong>HT19 vs HT18:</strong> HT18 has Qi wireless and faster MEMS micro-transients, but HT19 offers smoother, warmer vocal cohesion with zero metallic glare at a sub-€30 price.</span>
                 </div>
                 <div>
                   <span class="text-violet-300 font-bold block">5. N65 (HT21) vs N60 (HT19):</span>
-                  <span class="text-slate-400 text-[11px] leading-tight block">• <strong>N65 (~€49):</strong> Single 12mm vented driver provides natural vocal coherence without crossover phase lag; -60dB ANC with 8 mics suppresses speech and wind buffeting far better; adds 3-device multipoint, head tracking, and a slimmer shell.<br>• <strong>N60 (~€30):</strong> Best sub-€30 value for energetic V-shaped pop/EDM with heavy sub-bass and crisp dual-driver treble.</span>
+                  <span class="text-slate-400 text-xs leading-tight block">• <strong>N65 (~€49):</strong> Single 12mm vented driver provides natural vocal coherence without crossover phase lag; -60dB ANC with 8 mics suppresses speech and wind buffeting far better; adds 3-device multipoint, head tracking, and a slimmer shell.<br>• <strong>N60 (~€30):</strong> Best sub-€30 value for energetic V-shaped pop/EDM with heavy sub-bass and crisp dual-driver treble.</span>
                 </div>
               </div>
             </div>
@@ -2882,7 +2895,7 @@
 
   <!-- Floating Action Dock: Sound Bench & Back to Top -->
   <aside class="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] sm:bottom-5 right-4 sm:right-5 z-40 flex flex-col gap-2.5 items-end" id="floating-dock" aria-label="Quick Navigation and Audio Controls">
-    <button id="dock-soundbench-btn" type="button" aria-label="Toggle Acoustic Sound Bench player" title="Toggle Acoustic Sound Bench player" class="btn-tactile min-h-[44px] min-w-[44px] px-3.5 py-2.5 rounded-full bg-studio-900/95 hover:bg-studio-800 text-amber-300 border border-amber-400/40 hover:border-amber-400/70 shadow-2xl backdrop-blur-md flex items-center justify-center gap-2 text-xs font-mono font-bold cursor-pointer transition-all">
+    <button id="dock-soundbench-btn" type="button" aria-label="Toggle Acoustic Sound Bench player" title="Toggle Acoustic Sound Bench player" class="btn-tactile min-h-[44px] min-w-[44px] px-3.5 py-2.5 rounded-full bg-studio-900/95 hover:bg-studio-800 text-amber-300 border border-amber-400/40 hover:border-amber-400/70 shadow-2xl backdrop-blur-md hidden md:flex items-center justify-center gap-2 text-xs font-mono font-bold cursor-pointer transition-all">
       <i class="fa-solid fa-music text-amber-400"></i>
       <span class="hidden sm:inline">Sound Bench</span>
     </button>
@@ -6269,7 +6282,7 @@
               <!-- Price Comparison Header -->
               <div class="flex items-baseline justify-between gap-2">
                 <div>
-                  <span class="text-[11px] font-mono text-emerald-400 uppercase font-bold tracking-wider block">11.11 Floor Price</span>
+                  <span class="text-xs font-mono text-emerald-400 uppercase font-bold tracking-wider block">11.11 Floor Price</span>
                   <div class="text-2xl font-display font-black text-emerald-400 num-tabular leading-tight">
                     ~€${iem.price_eur_ali_1111}
                   </div>
@@ -6289,7 +6302,7 @@
                 <a href="${aliStore.url}" target="_blank" rel="noopener noreferrer" class="btn-tactile w-full min-h-[44px] px-3.5 py-2.5 rounded-xl bg-amber-400 text-black hover:bg-amber-300 font-mono text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition">
                   <i class="fa-solid fa-cart-shopping text-sm"></i>
                   <span>Ali Choice Deal (~€${iem.price_eur_ali_1111})</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] opacity-75 ml-0.5"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-75 ml-0.5"></i>
                 </a>
               ` : ''}
 
