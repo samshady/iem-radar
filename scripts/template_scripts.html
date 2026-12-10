@@ -265,12 +265,17 @@
 
     // Drawer Controls
     function openDrawer() {
+      wishlistDrawer.inert = false;
+      wishlistDrawer.removeAttribute('inert');
+      wishlistDrawer.setAttribute('aria-hidden', 'false');
       wishlistDrawer.classList.remove('translate-x-full');
       drawerBackdrop.classList.remove('hidden');
       updateShortlistUI();
     }
     function closeDrawer() {
       wishlistDrawer.classList.add('translate-x-full');
+      wishlistDrawer.setAttribute('aria-hidden', 'true');
+      wishlistDrawer.inert = true;
       drawerBackdrop.classList.add('hidden');
     }
     openWishlistTopBtn.addEventListener('click', openDrawer);
